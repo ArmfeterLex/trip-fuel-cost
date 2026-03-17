@@ -2,6 +2,8 @@
 
 Модуль для консольных приложений на C#, рассчитывающий стоимость поездки на автомобиле.
 
+<img width="1237" height="296" alt="trip-fuel-cost" src="https://github.com/user-attachments/assets/83b4dc71-76fc-4f98-83d9-bb4bf5abaf15" />
+
 ## Функциональность
 
 - Ввод расстояния поездки (в км)
